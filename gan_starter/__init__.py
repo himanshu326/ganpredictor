@@ -1,0 +1,2 @@
+"""Minimal GAN starter package."""
+
